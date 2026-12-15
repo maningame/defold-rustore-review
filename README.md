@@ -8,7 +8,7 @@
 |---|---|
 | SDK | `ru.rustore.sdk:review:10.5.1` |
 | Источник | rustore-defold-review, `master` от 08.09.2026 (`9329ada`) |
-| Нужен core | [defold-rustore-core](https://github.com/maningame/defold-rustore-core) `10.5.0-1` |
+| Нужен core | [defold-rustore-core](https://github.com/maningame/defold-rustore-core) `10.5.0-2` |
 | Платформы | Android, Defold 1.9+; на остальных — пустой модуль |
 | Документация | [rustore.ru/help/sdk/reviews-ratings/defold/10-5-1](https://www.rustore.ru/help/sdk/reviews-ratings/defold/10-5-1) |
 
@@ -20,7 +20,7 @@
 падает на слиянии манифестов.
 
 ```ini
-dependencies#N = https://github.com/maningame/defold-rustore-core/archive/refs/tags/10.5.0-1.zip
+dependencies#N = https://github.com/maningame/defold-rustore-core/archive/refs/tags/10.5.0-2.zip
 dependencies#M = https://github.com/maningame/defold-rustore-review/archive/refs/tags/10.5.1-1.zip
 ```
 
